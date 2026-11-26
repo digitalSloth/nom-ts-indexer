@@ -81,7 +81,7 @@ All configuration is via environment variables (or `.env`).
 | `START_HEIGHT` | — | On a database with no indexed momentum, treated as already indexed, so indexing starts at `START_HEIGHT + 1`. Balances and contract state then miss every block below it |
 | `EXIT_AFTER_SYNC` | `false` | Exit after historical sync instead of following new momentums |
 | `STALL_EXIT_SECONDS` | 300 | In real-time mode, fail over when no momentum is indexed for this long |
-| `GENESIS_PATH` | `json/genesis.json` | Genesis file for the seeders and plugins. The default file is not shipped: set `json/genesis-mainnet.json` or `json/genesis-devnet.json` to match `CHAIN_ID` |
+| `GENESIS_PATH` | `json/genesis-mainnet.json` | Genesis file for the seeders and plugins. Set it to match `CHAIN_ID`: `json/genesis-devnet.json` for the local devnet |
 | `DEBUG` | `false` | Log the resolved Zenon configuration |
 | `WEBHOOK_URL` | — | Optional single webhook endpoint |
 | `WEBHOOK_SECRET` | — | Optional HMAC secret for `WEBHOOK_URL` |

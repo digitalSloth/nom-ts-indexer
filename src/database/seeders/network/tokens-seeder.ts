@@ -27,7 +27,7 @@ interface GenesisData {
 
 /**
  * Seed genesis tokens (ZNN and QSR). Source file resolved from the GENESIS_PATH
- * env var (defaults to json/genesis.json).
+ * env var (defaults to json/genesis-mainnet.json).
  */
 export async function seedNetworkTokens(): Promise<void> {
   console.log(`Seeding network tokens from ${genesisPath}...`);

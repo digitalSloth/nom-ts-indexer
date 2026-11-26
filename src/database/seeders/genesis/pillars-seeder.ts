@@ -22,7 +22,7 @@ interface GenesisData {
 
 /**
  * Seed genesis pillars. Source file resolved from the GENESIS_PATH env var
- * (defaults to json/genesis.json).
+ * (defaults to json/genesis-mainnet.json).
  */
 export async function seedGenesisPillars(): Promise<void> {
   console.log(`Seeding genesis pillars from ${genesisPath}...`);

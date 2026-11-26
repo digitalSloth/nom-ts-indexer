@@ -35,7 +35,7 @@ interface PluginContext {
   log: PluginLogger;                // info/warn/error
   db: PluginDb;                     // Knex instance (+ legacy execute/query)
   databaseUrl: string;              // DATABASE_URL env var, empty unless set
-  genesisPath: string;              // path to genesis.json
+  genesisPath: string;              // path to the genesis file (GENESIS_PATH)
 }
 ```
 

@@ -260,7 +260,7 @@ The registries are key to throughput — ~99% of lookups are O(1) Map hits.
 1. **Network seeders**: burn address, embedded contract accounts, ZNN and QSR, the bridge and liquidity starting state (administrator, settings rows), contract methods. The indexer also adds missing contract methods on every start, so a newer SDK's methods reach a seeded database.
 2. **Genesis seeders**: account balances, pillars, legacy pillar entries, fusions, sporks and legacy swap entries. Genesis times come from `GenesisTimestampSec`.
 
-The ZNN and QSR network seeder and the genesis seeders read the file at `GENESIS_PATH`. Its default, `json/genesis.json`, is not shipped. Set it to `json/genesis-mainnet.json` or `json/genesis-devnet.json` to match `CHAIN_ID`. The seeders do not check the chain id.
+The ZNN and QSR network seeder and the genesis seeders read the file at `GENESIS_PATH`. Its default is `json/genesis-mainnet.json`, matching the default `CHAIN_ID` of 1. Set `json/genesis-devnet.json` for the local devnet. The seeders do not check the chain id.
 
 `db:seed` runs only on an empty database, and sets `indexer_state.seeded_at` once every seeder finishes. A later run sees the marker and skips, because the seeders overwrite indexed balances and supplies and would duplicate the genesis pillars. Seeded rows without the marker mean a seed run stopped partway, so `db:seed` exits with an error that tells you to run `npm run reset`.
 

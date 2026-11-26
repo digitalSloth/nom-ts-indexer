@@ -16,7 +16,7 @@ interface GenesisData {
 
 /**
  * Seed genesis accounts. Source file resolved from the GENESIS_PATH env var
- * (defaults to json/genesis.json).
+ * (defaults to json/genesis-mainnet.json).
  */
 export async function seedGenesisAccounts(): Promise<void> {
   console.log(`Seeding genesis accounts from ${genesisPath}...`);

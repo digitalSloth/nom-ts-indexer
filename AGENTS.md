@@ -116,7 +116,7 @@ All config via env vars or `.env`. Key vars:
 | `WEBHOOK_URL` | Optional single webhook endpoint |
 | `PLUGINS_CONFIG_PATH` | Optional path to plugins JSON config (default: `plugins.json`) |
 | `STALL_EXIT_SECONDS` | In real-time mode, fail over after this long without progress (default 300) |
-| `GENESIS_PATH` | Genesis file for the seeders. The default `json/genesis.json` is not shipped, so set it to match `CHAIN_ID` |
+| `GENESIS_PATH` | Genesis file for the seeders (default `json/genesis-mainnet.json`, matching the default `CHAIN_ID`). Set `json/genesis-devnet.json` for the local devnet |
 
 The full list is in `README.md`.
 
